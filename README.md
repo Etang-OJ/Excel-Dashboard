@@ -1,3 +1,6 @@
+<img width="2480" height="971" alt="SecureTechDashboard" src="https://github.com/user-attachments/assets/2f6f0c8d-67ce-484f-a31b-a1452f16049b" />
+
+
 # Excel-Dashboard- SecureTech Solutions
 
 This is an interactive Excel dashboard built for SecureTech Solutions, a security technology company operating across Africa.
